@@ -1,0 +1,1 @@
+To add a new city to the homepage map, you'll need the latitude and longitude of the city and the url of the titles list for that city. Add this information to oregon/static/titlescities.txt following the format: label,lat,lon,url. 
