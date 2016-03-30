@@ -2,7 +2,7 @@ to add an essay where the filename is auroraborealis.html
 1. review html  
 2. move into oregon/templates/history/ and if needed, fix permissions  
 3. add links in oregon/templates/history/essays_or.html, eg  
-&lt;li&gt;&lt;a href="{% url chronam_auroraborealis %}"&gt;Aurora, &lt;em&gt;Aurora Borealis&lt;/em&gt; Essay&lt;/a&gt;&lt;/li&gt  
+&lt;li&gt;&lt;a href="{% url chronam_auroraborealis %}"&gt;Aurora, &lt;em&gt;Aurora Borealis&lt;/em&gt; Essay&lt;/a&gt;&lt;/li&gt;  
 4. add item to the end of oregon/views/static.py, eg  
 @cache_page(settings.DEFAULT_TTL_SECONDS)  
 def auroraborealis(request):  
