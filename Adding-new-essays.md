@@ -11,7 +11,7 @@ def auroraborealis(request):
                               context_instance=RequestContext(request))  
 5. add item to the static import list in oregon/views/__init__.py  
 6. add item to urls.py, eg  
-url(r'^history/auroraborealis/$','auroraborealis', name="chronam_auroraborealis"),
+url(r'^history/auroraborealis/$','auroraborealis', name="chronam_auroraborealis"),  
 7. be ready to restart  
 sudo service jetty restart  
 sudo service httpd restart  
