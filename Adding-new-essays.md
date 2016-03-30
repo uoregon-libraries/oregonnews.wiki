@@ -1,5 +1,5 @@
 to add an essay where the filename is auroraborealis.html  
-1. review html  
+1. check over html, template tags  
 2. move into oregon/templates/history/ and if needed, fix permissions  
 3. add links in oregon/templates/history/essays_or.html, eg  
 &lt;li&gt;&lt;a href="{% url chronam_auroraborealis %}"&gt;Aurora, &lt;em&gt;Aurora Borealis&lt;/em&gt; Essay&lt;/a&gt;&lt;/li&gt;  
